@@ -19,6 +19,8 @@
 
 ## News
 
+* **`Dec. 18th, 2026`:** 🎉 Three SVOR-related works have been accepted by ICLR 2027! [**PanoErase**](https://openreview.net/forum?id=F9WNs3dn5t), a panoramic video object removal method **built on top of SVOR**, and [**TV-AudioRemover**](https://openreview.net/forum?id=g66HeCIqjH), a text-visual guided sound removal method **also built on top of SVOR**; [**EgoMatrix**](https://openreview.net/forum?id=YNP2cX7hVN), a data engine that converts egocentric human videos into robot demonstrations, **uses SVOR for background removal in its pipeline**. Congrats to the authors! We welcome everyone to build on SVOR and push its potential even further! 🎉
+
 * **`May. 15th, 2026`:** 🔥 Check out our video removal evaluation benchmark [**PROVE**](https://xiaomi-research.github.io/prove/) — a comprehensive benchmark for evaluating video object removal quality!
 
 * **`Apr. 21th, 2026`:** [Inference code](#quick-test) and [pretrained loras](#pretrained-weights) are now available. 🎉
